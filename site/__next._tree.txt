@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/0y_f23-768sk2.css","style"]
+:HL["/_next/static/chunks/3hgjc0lo02ekb.css","style"]
+:HC["/",""]
 :HL["/art/logo.svg","image"]
-:HL["/art/petty-knight-standing-v1.webp","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"7Xd0Qm6dHw_eCMyFy-jKG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"abTEdhAUgSdK8UcvkDU7P","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
