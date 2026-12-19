@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/3hgjc0lo02ekb.css","style"]
+:HL["/_next/static/chunks/06_kkco9b_ccp.css","style"]
 :HC["/",""]
 :HL["/art/logo.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"section","t":"d","k":"projects","s":["articles"]},"h":65632,"c":"$Q2"}]]
-0:{"b":"abTEdhAUgSdK8UcvkDU7P","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"QQrEJqgnPl27MtPHyKw-a","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
